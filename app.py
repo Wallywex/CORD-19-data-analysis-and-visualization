@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
 
-# --- Load Data ---
+#  Load Data
 @st.cache_data
 def load_data():
     df = pd.read_csv("data/cleaned_metadata.csv", parse_dates=["publish_time"])
